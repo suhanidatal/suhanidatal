@@ -21,37 +21,14 @@
 - 💼 Open to **Internships and Entry-Level Data Science / Data Analyst Roles**
 - 📍 Based in **India**
 
-- ## 🛠️ Tech Stack
+- ## 📊 GitHub Stats
 
-### 🧠 Programming & Data Science
-- Python
-- SQL
-- Pandas, NumPy
-- Matplotlib, Seaborn
-- Scikit-learn
-- TensorFlow
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=suhanidatal&show_icons=true&theme=tokyonight" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suhanidatal&layout=compact&theme=tokyonight" height="165"/>
+</p>
 
-### 📊 Data Analytics & Visualization
-- Power BI
-- Microsoft Excel
-- Advanced Excel
-
-### 🤖 AI & Machine Learning
-- Machine Learning
-- Deep Learning
-- Generative AI (Learning)
-
-### 🌐 Web Development & Backend
-- HTML, CSS, JavaScript
-- React
-- FastAPI
-
-### 🗄️ Database & Tools
-- MySQL
-- SQLite
-- Git & GitHub
-- VS Code
-- Jupyter Notebook
-
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=suhanidatal&theme=tokyonight" />
+</p>
 
