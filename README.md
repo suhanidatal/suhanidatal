@@ -25,28 +25,38 @@
 
 ```python
 ai_stack = {
-    "Programming": ["Python", "SQL"],
-    "ML Frameworks": ["Scikit-Learn", "TensorFlow"],
-    "Data Processing": ["Pandas", "NumPy"],
-    "Data Visualization": ["Matplotlib", "Seaborn"],
-    "Deep Learning": [
-        "Artificial Neural Networks",
-        "Model Training",
-        "Model Evaluation"
-    ],
-    "Generative AI (Learning)": [
-        "LLMs", "RAG", "AI Agents", "Prompt Engineering"
-    ],
-    "ML Applications": [
-        "Fraud Detection",
-        "Predictive Analytics",
-        "Model Monitoring",
-        "Data Drift Detection"
-    ],
-    "Deployment": ["FastAPI", "React"],
-    "Databases": ["MySQL", "SQLite"]
+    "Languages": ["Python", "SQL"],
+    "ML": ["Scikit-Learn", "TensorFlow"],
+    "Data Science": ["Pandas", "NumPy"],
+    "AI": ["LLMs", "RAG", "AI Agents"],
+    "Backend": ["FastAPI", "React"],
+    "Database": ["MySQL", "SQLite"]
 }
 ```
+## 🛠️ Tech Stack
+
+### 🧠 AI / ML / Data Science
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+### 📊 Data Analytics
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+### 🌐 Web & Backend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### 🗄️ Database & Tools
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 - ## 📊 GitHub Stats
 
