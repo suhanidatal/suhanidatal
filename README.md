@@ -21,40 +21,32 @@
 - 💼 Open to **Internships and Entry-Level Data Science / Data Analyst Roles**
 - 📍 Based in **India**
 
-- 
+## 🤖 AI & LLM Expertise
+
+```python
 ai_stack = {
-    "Programming": [
-        "Python"
-    ],
-    "ML Frameworks": [
-        "Scikit-Learn",
-        "TensorFlow"
-    ],
-    "Data Processing": [
-        "Pandas",
-        "NumPy"
-    ],
+    "Programming": ["Python", "SQL"],
+    "ML Frameworks": ["Scikit-Learn", "TensorFlow"],
+    "Data Processing": ["Pandas", "NumPy"],
+    "Data Visualization": ["Matplotlib", "Seaborn"],
     "Deep Learning": [
         "Artificial Neural Networks",
         "Model Training",
         "Model Evaluation"
     ],
     "Generative AI (Learning)": [
-        "LLMs",
-        "RAG",
-        "AI Agents",
-        "Prompt Engineering"
+        "LLMs", "RAG", "AI Agents", "Prompt Engineering"
     ],
-    "Deployment": [
-        "FastAPI",
-        "React"
+    "ML Applications": [
+        "Fraud Detection",
+        "Predictive Analytics",
+        "Model Monitoring",
+        "Data Drift Detection"
     ],
-    "Databases": [
-        "MySQL",
-        "SQLite"
-    ]
+    "Deployment": ["FastAPI", "React"],
+    "Databases": ["MySQL", "SQLite"]
 }
-
+```
 
 - ## 📊 GitHub Stats
 
