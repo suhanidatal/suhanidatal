@@ -21,5 +21,37 @@
 - 💼 Open to **Internships and Entry-Level Data Science / Data Analyst Roles**
 - 📍 Based in **India**
 
+- ## 🛠️ Tech Stack
+
+### 🧠 Programming & Data Science
+- Python
+- SQL
+- Pandas, NumPy
+- Matplotlib, Seaborn
+- Scikit-learn
+- TensorFlow
+
+### 📊 Data Analytics & Visualization
+- Power BI
+- Microsoft Excel
+- Advanced Excel
+
+### 🤖 AI & Machine Learning
+- Machine Learning
+- Deep Learning
+- Generative AI (Learning)
+
+### 🌐 Web Development & Backend
+- HTML, CSS, JavaScript
+- React
+- FastAPI
+
+### 🗄️ Database & Tools
+- MySQL
+- SQLite
+- Git & GitHub
+- VS Code
+- Jupyter Notebook
+
 ---
 
