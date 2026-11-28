@@ -32,3 +32,59 @@
   <img src="https://streak-stats.demolab.com?user=suhanidatal&theme=tokyonight" />
 </p>
 
+---
+
+## 🚀 Featured Projects
+
+### 🌱 1. Smart Agriculture MLOps
+- Developed a machine learning application for smart agriculture.
+- Provides intelligent fertilizer recommendations.
+- **Technologies:** Python, Machine Learning, React, FastAPI
+
+### 🛒 2. WasteWise-AI
+- Developed an AI-powered food waste management system.
+- Includes sales forecasting, expiry risk prediction and waste recommendations.
+- **Technologies:** Python, Scikit-learn, FastAPI, React, MySQL
+
+### 🚲 3. Citi Bike Weather Analysis
+- Analyzed 3 million NYC bike-sharing records combined with weather data.
+- Explored travel patterns and weather-related trends.
+- **Technologies:** Python, Pandas, NumPy, Matplotlib
+
+### 🏨 4. ML Model Degradation Prediction
+- Developed a machine learning monitoring project.
+- Analyzes model performance degradation, data drift and early warning signals.
+- **Technologies:** Python, Pandas, Scikit-learn
+
+### 💳 5. Fraud Detection Analysis
+- Built a machine learning project to identify fraudulent financial transactions.
+- Worked with imbalanced datasets and classification techniques.
+- **Technologies:** Python, Pandas, NumPy, Scikit-learn, Random Forest
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+<a href="https://github.com/suhanidatal">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="YOUR_LINKEDIN_PROFILE_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+</p>
+
+<p align="center">
+💼 Open to Data Analyst, Data Scientist and Machine Learning opportunities.
+</p>
+
+---
+
+<p align="center">
+  <i>"Turning Data into Insights, and Ideas into Intelligent Solutions."</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my GitHub profile! 
+</p>
+
